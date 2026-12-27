@@ -20,13 +20,13 @@ Une attention particulière sera accordée à la recherche de données fiables c
 
 La recherche s'articule autour de quatre axes principaux :
 
-** Axe 1 **— Ressources et infrastructures de l'IA : étude des infrastructures physiques, des équipements informatiques, des besoins énergétiques et hydriques ainsi que des contraintes liées à leur implantation.
+ Axe 1 — Ressources et infrastructures de l'IA : étude des infrastructures physiques, des équipements informatiques, des besoins énergétiques et hydriques ainsi que des contraintes liées à leur implantation.
 
-** Axe 2 — **Intelligence artificielle et réseaux informatiques : analyse des apports de l'IA dans l'administration, la supervision, l'optimisation et la sécurité des réseaux, ainsi que de ses effets négatifs et de ses limites.
+Axe 2 — Intelligence artificielle et réseaux informatiques : analyse des apports de l'IA dans l'administration, la supervision, l'optimisation et la sécurité des réseaux, ainsi que de ses effets négatifs et de ses limites.
 
-** Axe 3 **— Contexte béninois : étude des ressources et infrastructures disponibles au Bénin, évaluation des besoins et comparaison avec les exigences des infrastructures d'intelligence artificielle.
+Axe 3 — Contexte béninois : étude des ressources et infrastructures disponibles au Bénin, évaluation des besoins et comparaison avec les exigences des infrastructures d'intelligence artificielle.
 
-**Axe 4 **— Conclusion et projections futures : synthèse des résultats, perspectives d'évolution et orientations pour un développement de l'IA adapté aux réalités locales.
+Axe 4 — Conclusion et projections futures : synthèse des résultats, perspectives d'évolution et orientations pour un développement de l'IA adapté aux réalités locales.
 
 ### 4. Approche méthodologique
 
