@@ -1,0 +1,261 @@
+# 1.2. Les ressources matérielles et informatiques nécessaires à l'intelligence artificielle
+
+Le fonctionnement des systèmes d'intelligence artificielle repose sur un ensemble de ressources matérielles et informatiques capables d'assurer le traitement, le stockage, la circulation et la conservation de grandes quantités de données. Ces ressources constituent la base physique des infrastructures d'IA, depuis les stations de travail individuelles jusqu'aux centres de données spécialisés dans l'entraînement et le déploiement de modèles de grande dimension.
+
+Les besoins matériels varient selon la nature du modèle, la quantité de données traitées, la complexité des calculs et le nombre d'utilisateurs simultanés. Un modèle léger destiné à la détection d'anomalies sur un réseau local ne nécessite pas les mêmes ressources qu'un grand modèle de langage entraîné sur plusieurs milliers de processeurs graphiques.
+
+L'étude de ces ressources permet donc de mieux comprendre les conditions techniques nécessaires au développement de l'IA, mais également les obstacles économiques et matériels qui peuvent limiter son adoption dans les environnements disposant de capacités informatiques réduites.
+
+## 1.2.1. Les processeurs centraux (CPU)
+
+Le processeur central, ou Central Processing Unit (CPU), est un composant essentiel de tout système informatique. Il exécute les instructions générales des programmes, coordonne les opérations du système d'exploitation et assure la communication entre les différents composants matériels.
+
+Dans une infrastructure d'intelligence artificielle, le CPU conserve plusieurs fonctions importantes :
+
+- Préparer et organiser les données destinées aux accélérateurs de calcul.
+- Exécuter les opérations générales qui ne nécessitent pas obligatoirement un processeur spécialisé.
+- Gérer les processus, les services et les applications qui composent l'environnement informatique.
+- Coordonner les échanges entre les processeurs graphiques, la mémoire vive, les systèmes de stockage et les interfaces réseau.
+- Assurer certaines opérations de prétraitement, de traitement et de post-traitement des données.
+
+Même lorsque les calculs d'un modèle sont principalement exécutés sur des GPU, le CPU reste indispensable pour orchestrer l'ensemble du système.
+
+La puissance d'un CPU dépend notamment de son architecture, de sa fréquence, du nombre de cœurs, de sa capacité à traiter plusieurs tâches simultanément et de ses caractéristiques de communication avec les autres composants.
+
+Cependant, les processeurs centraux ne sont pas toujours les plus adaptés aux opérations massivement parallèles utilisées dans l'entraînement des réseaux de neurones. C'est pourquoi les infrastructures modernes associent généralement des CPU à des accélérateurs spécialisés.
+
+## 1.2.2. Les processeurs graphiques (GPU) et les accélérateurs spécialisés
+
+Les Graphics Processing Units (GPU), initialement conçus pour le traitement graphique, sont aujourd'hui largement utilisés dans les infrastructures d'intelligence artificielle.
+
+Contrairement à un CPU, qui est conçu pour exécuter une grande diversité d'instructions, un GPU dispose d'un grand nombre d'unités de calcul capables d'effectuer simultanément de nombreuses opérations similaires.
+
+Cette architecture est particulièrement adaptée aux calculs matriciels et vectoriels utilisés par les algorithmes d'apprentissage automatique et d'apprentissage profond.
+
+Les GPU interviennent notamment dans :
+
+- L'entraînement des modèles d'apprentissage profond.
+- L'exécution des réseaux de neurones.
+- Le traitement parallèle de grandes quantités de données.
+- L'inférence des modèles, c'est-à-dire leur utilisation pour produire des prédictions ou des réponses.
+- Le traitement de données complexes, notamment les images, les vidéos, les sons et les séquences textuelles.
+
+### Entraînement et inférence : deux niveaux de besoins matériels
+
+Il est important de distinguer deux opérations.
+
+**L'entraînement** consiste à ajuster les paramètres d'un modèle à partir de données. Cette opération peut nécessiter une quantité importante de calcul, de mémoire et de temps. Pour les modèles de grande dimension, plusieurs GPU peuvent être associés afin de répartir les calculs.
+
+**L'inférence** correspond à l'utilisation d'un modèle déjà entraîné pour produire un résultat. Elle peut être réalisée avec des ressources beaucoup plus modestes, selon la taille du modèle, sa précision numérique, le nombre de requêtes et les exigences de temps de réponse.
+
+Cette distinction est importante : toutes les organisations qui utilisent l'IA n'ont pas besoin de posséder une infrastructure capable d'entraîner de grands modèles. Certaines peuvent simplement héberger ou utiliser des modèles déjà entraînés.
+
+### Les autres accélérateurs de calcul
+
+Les GPU ne constituent pas la seule solution matérielle pour accélérer les traitements d'IA.
+
+On trouve également :
+
+- **TPU (Tensor Processing Unit)** : des circuits spécialisés développés par Google pour accélérer les opérations associées à l'apprentissage automatique.
+- **NPU (Neural Processing Unit)** : des unités de traitement neuronal intégrées dans certains processeurs et appareils, notamment les ordinateurs portables et les smartphones.
+- **ASIC (Application-Specific Integrated Circuit)** : des circuits électroniques conçus pour effectuer des tâches spécifiques avec une architecture adaptée à leur utilisation.
+
+Ces technologies permettent d'adapter les ressources de calcul à différents environnements. Un centre de données destiné à l'entraînement de grands modèles ne mobilisera pas nécessairement les mêmes accélérateurs qu'un équipement embarqué chargé d'effectuer de la reconnaissance d'images ou de détecter des anomalies localement.
+
+Les TPU, par exemple, sont conçus autour d'unités spécialisées dans les opérations matricielles et disposent de leur propre mémoire à haute bande passante.
+
+## 1.2.3. La mémoire vive (RAM)
+
+La Random Access Memory (RAM), ou mémoire vive, est utilisée pour conserver temporairement les données et les instructions nécessaires à l'exécution des programmes.
+
+Dans une infrastructure d'IA, elle permet notamment de :
+
+- Charger les données avant leur traitement.
+- Exécuter les applications et les services associés aux modèles.
+- Stocker temporairement les résultats intermédiaires.
+- Assurer le fonctionnement des systèmes d'exploitation et des environnements logiciels.
+- Alimenter les GPU en données lorsque celles-ci doivent être transférées depuis la mémoire principale.
+
+La capacité de la RAM influence le nombre de processus pouvant fonctionner simultanément et la quantité de données que le système peut manipuler sans recourir continuellement au stockage secondaire.
+
+Une mémoire vive insuffisante peut entraîner des ralentissements, des échanges excessifs avec le stockage et, dans certains cas, l'impossibilité d'exécuter certaines applications ou certains modèles.
+
+Il faut toutefois distinguer la capacité de la RAM de sa vitesse. La bande passante mémoire, la latence, le nombre de canaux mémoire et la compatibilité avec le processeur influencent également les performances.
+
+Dans les serveurs destinés à l'IA, la RAM doit être dimensionnée en fonction des tâches exécutées par les CPU, des besoins des applications et de la quantité de données manipulées.
+
+## 1.2.4. La mémoire vidéo (VRAM) et la mémoire à haute bande passante (HBM)
+
+La mémoire vidéo, ou Video Random Access Memory (VRAM), est une mémoire associée à un processeur graphique. Elle permet de conserver les données nécessaires aux opérations réalisées par le GPU.
+
+Dans le domaine de l'IA, elle peut contenir :
+
+- Les paramètres du modèle.
+- Les données utilisées pendant les calculs.
+- Les activations des réseaux de neurones.
+- Les résultats intermédiaires.
+- Les informations nécessaires à l'exécution des opérations d'entraînement ou d'inférence.
+
+La capacité de cette mémoire constitue une contrainte majeure. Un modèle peut disposer d'un nombre de paramètres important sans pouvoir être chargé intégralement dans la mémoire d'un GPU donné.
+
+Dans ce cas, plusieurs stratégies peuvent être utilisées : répartir le modèle entre plusieurs GPU, réduire sa précision numérique, utiliser des techniques de quantification ou transférer certaines données vers d'autres niveaux de mémoire. Ces solutions peuvent toutefois introduire des compromis en matière de performances ou de complexité.
+
+### La différence entre VRAM et HBM
+
+La VRAM désigne généralement la mémoire utilisée par les processeurs graphiques, tandis que la High Bandwidth Memory (HBM) désigne une technologie de mémoire à très haute bande passante, intégrée à proximité du processeur ou de l'accélérateur.
+
+La HBM permet de transférer rapidement de grandes quantités de données entre la mémoire et les unités de calcul. Elle est particulièrement importante pour les accélérateurs utilisés dans les infrastructures d'IA à grande échelle.
+
+À titre d'exemple, les caractéristiques techniques publiées par NVIDIA pour ses plateformes HGX indiquent des configurations de huit GPU H100 disposant au total de 640 Go de mémoire HBM3, et de huit GPU H200 disposant au total d'environ 1,1 To de mémoire HBM3e. Ces chiffres illustrent les capacités des systèmes spécialisés, mais ne constituent pas des besoins minimaux pour exécuter une application d'IA.
+
+La mémoire disponible ne doit donc pas être évaluée uniquement en gigaoctets. Sa bande passante, sa latence et son architecture sont également déterminantes.
+
+## 1.2.5. Les systèmes de stockage : SSD, NVMe et disques durs
+
+Les infrastructures d'intelligence artificielle doivent stocker des volumes importants de données : jeux de données d'entraînement, modèles, fichiers de configuration, journaux d'activité, résultats de calcul et sauvegardes.
+
+Les systèmes de stockage assurent la conservation de ces informations et leur mise à disposition aux ressources de calcul.
+
+Plusieurs technologies peuvent être utilisées.
+
+### Les disques durs (HDD)
+
+Les Hard Disk Drives (HDD) reposent sur des supports magnétiques. Ils permettent de stocker de grandes quantités de données à un coût généralement inférieur à celui des solutions SSD de capacité comparable.
+
+Ils peuvent être utilisés pour :
+
+- L'archivage de jeux de données.
+- La conservation de sauvegardes.
+- Le stockage de données historiques.
+- La conservation de fichiers volumineux qui ne nécessitent pas un accès permanent à très faible latence.
+
+Leur principale limite réside dans leur vitesse d'accès, généralement inférieure à celle des SSD.
+
+### Les disques SSD
+
+Les Solid State Drives (SSD) utilisent de la mémoire flash pour stocker les informations. Ils offrent des temps d'accès plus faibles et de meilleures performances que les disques durs traditionnels.
+
+Ils sont particulièrement utiles pour :
+
+- Le démarrage des systèmes.
+- Le chargement des modèles.
+- Le traitement de données fréquemment utilisées.
+- Le stockage des fichiers temporaires.
+- L'accès rapide aux applications et aux bases de données.
+
+### Les SSD NVMe
+
+Non-Volatile Memory Express (NVMe) est une interface et un protocole conçus pour exploiter les capacités des mémoires flash à travers des connexions PCI Express.
+
+Les SSD NVMe peuvent offrir des débits et des temps d'accès particulièrement adaptés aux charges de travail exigeantes.
+
+Dans les infrastructures d'IA, ils peuvent servir au chargement rapide des données, à la mise en cache, au stockage local et à l'accès aux fichiers utilisés pendant les traitements.
+
+### Les systèmes de stockage distribués
+
+À grande échelle, les données ne sont pas nécessairement conservées sur un seul serveur. Elles peuvent être réparties entre plusieurs équipements interconnectés.
+
+On distingue notamment :
+
+- Le stockage bloc, utilisé pour fournir des volumes aux serveurs et aux applications.
+- Le stockage fichier, qui permet aux différents systèmes d'accéder à une organisation commune de fichiers.
+- Le stockage objet, adapté à la conservation de grands volumes de données structurées sous forme d'objets.
+
+Les architectures de centres de données destinées à l'IA peuvent combiner ces différentes solutions en fonction des applications et des exigences de débit.
+
+La capacité totale de stockage ne suffit donc pas à caractériser une infrastructure. Il faut également prendre en compte le débit de lecture et d'écriture, la latence, la disponibilité, la redondance et les mécanismes de sauvegarde.
+
+## 1.2.6. Les équipements et infrastructures réseau
+
+Le réseau constitue un élément essentiel des infrastructures d'intelligence artificielle. Il assure la communication entre les serveurs, les GPU, les systèmes de stockage, les équipements de sécurité et les utilisateurs.
+
+Dans une infrastructure distribuée, les ressources de calcul peuvent être réparties sur plusieurs serveurs ou plusieurs racks. Les échanges entre ces équipements doivent être suffisamment rapides pour éviter que les communications deviennent un facteur limitant.
+
+Les principaux équipements concernés sont :
+
+- Les cartes réseau (NIC), qui assurent la connexion des serveurs au réseau.
+- Les commutateurs Ethernet, qui permettent l'interconnexion des équipements.
+- Les routeurs, qui assurent la communication entre différents réseaux.
+- Les équipements de sécurité, notamment les pare-feu.
+- Les interfaces et commutateurs spécialisés pour les communications à très haut débit entre accélérateurs.
+
+### Les communications entre serveurs
+
+Dans les infrastructures d'IA distribuées, deux grandes catégories de communications doivent être distinguées.
+
+**Le trafic nord-sud (North-South)** correspond aux échanges entre l'infrastructure et les systèmes externes : utilisateurs, applications, services cloud ou réseaux de stockage.
+
+**Le trafic est-ouest (East-West)** correspond aux communications internes entre les serveurs et les équipements du centre de données. Il joue un rôle particulièrement important lorsque plusieurs GPU répartis sur différents serveurs doivent échanger des données pendant l'entraînement d'un modèle.
+
+Une bande passante insuffisante ou une latence trop élevée peut ralentir les opérations distribuées, même si les GPU disposent d'une puissance de calcul importante.
+
+### Ethernet et InfiniBand
+
+Ethernet est une technologie largement utilisée dans les réseaux informatiques et les centres de données. Elle permet de construire des infrastructures évolutives, allant de petits réseaux locaux à des architectures de très grande capacité.
+
+InfiniBand est une technologie d'interconnexion à haut débit et faible latence, utilisée notamment dans les environnements de calcul haute performance et certaines infrastructures d'IA.
+
+Le choix entre Ethernet et InfiniBand dépend notamment des performances recherchées, des applications, des coûts, de la compatibilité matérielle et des compétences nécessaires à l'exploitation.
+
+Il existe également des technologies d'interconnexion spécialisées, comme NVLink, conçues pour permettre des communications à haut débit entre GPU compatibles.
+
+Les architectures de référence de NVIDIA distinguent notamment les réseaux destinés aux communications entre GPU, les réseaux d'accès externe, les connexions de stockage et les réseaux d'administration. Cette séparation permet de mieux répondre aux exigences de performance, de sécurité et de disponibilité.
+
+## 1.2.7. Les contraintes techniques et matérielles
+
+L'exploitation de ressources informatiques destinées à l'IA entraîne plusieurs contraintes qui doivent être prises en compte lors de la conception d'une infrastructure.
+
+### La compatibilité des composants
+
+Tous les composants ne sont pas automatiquement compatibles entre eux. Les performances dépendent notamment des interfaces utilisées, des générations de processeurs, des capacités des cartes mères, des standards PCI Express et des caractéristiques des modules de mémoire.
+
+Une infrastructure mal équilibrée peut empêcher certains composants d'exploiter pleinement leurs capacités.
+
+### La disponibilité et le coût des équipements
+
+Les GPU spécialisés, les mémoires à haute bande passante, les serveurs haute densité et les équipements réseau à très haut débit représentent des investissements importants.
+
+Le coût d'une infrastructure ne se limite pas à l'achat des composants. Il comprend également les serveurs, les systèmes de stockage, les équipements réseau, les logiciels, la maintenance, les pièces de remplacement et les installations nécessaires à leur exploitation.
+
+### La consommation électrique
+
+Les processeurs, les accélérateurs, les mémoires, les équipements réseau et les systèmes de stockage consomment de l'électricité.
+
+Plus le nombre d'équipements augmente, plus les besoins énergétiques de l'infrastructure peuvent devenir importants. Cette consommation doit être considérée avec celle des systèmes de refroidissement et des autres équipements du centre de données.
+
+### La dissipation thermique
+
+Les composants électroniques produisent de la chaleur lorsqu'ils fonctionnent. Les équipements de calcul haute performance nécessitent donc des solutions de refroidissement adaptées.
+
+Une température excessive peut affecter la stabilité, les performances et la durée de vie des équipements.
+
+### La maintenance et la durée de vie
+
+Les infrastructures d'IA nécessitent des opérations régulières de maintenance : remplacement de composants, mise à jour des firmwares, surveillance des températures, contrôle des performances et gestion des pannes.
+
+Les évolutions rapides des technologies peuvent également rendre certains équipements moins adaptés aux nouvelles générations de modèles.
+
+## 1.2.8. Synthèse des ressources matérielles
+
+Le tableau suivant présente les principales ressources matérielles nécessaires aux infrastructures d'intelligence artificielle et leurs fonctions respectives.
+
+| Ressource | Fonction principale | Utilisation dans l'IA | Principale contrainte |
+|---|---|---|---|
+| CPU | Calcul général et orchestration | Gestion des applications, prétraitement et coordination | Capacité de calcul et nombre de cœurs |
+| GPU | Calcul parallèle | Entraînement et inférence des modèles | Coût, consommation et capacité mémoire |
+| TPU / NPU / ASIC | Accélération spécialisée | Calculs adaptés à certains algorithmes d'IA | Compatibilité et dépendance technologique |
+| RAM | Mémoire principale | Chargement et traitement temporaire des données | Capacité et bande passante |
+| VRAM / HBM | Mémoire des accélérateurs | Conservation des paramètres et données de calcul | Capacité, bande passante et coût |
+| HDD | Stockage magnétique | Archivage et conservation de grands volumes | Temps d'accès |
+| SSD / NVMe | Stockage rapide | Chargement des modèles et accès aux données | Coût, endurance et capacité |
+| NIC | Connexion réseau des serveurs | Communication avec les autres équipements | Débit, latence et compatibilité |
+| Switches et routeurs | Interconnexion des équipements | Transport des données entre serveurs et réseaux | Capacité, évolutivité et disponibilité |
+| Équipements de sécurité | Protection des communications | Contrôle des accès et segmentation | Complexité de configuration et maintenance |
+
+### Conclusion de la section
+
+Les ressources matérielles constituent un facteur déterminant dans le développement et l'exploitation de l'intelligence artificielle. Les CPU assurent le traitement général et la coordination, les GPU et autres accélérateurs exécutent les calculs spécialisés, les mémoires permettent de manipuler les données et les systèmes de stockage assurent leur conservation. Les équipements réseau garantissent, quant à eux, la communication entre les différentes composantes de l'infrastructure.
+
+Ces éléments fonctionnent de manière complémentaire. La puissance de calcul disponible ne garantit pas, à elle seule, de bonnes performances : elle dépend également de la capacité mémoire, de la vitesse de stockage et de la qualité des interconnexions.
+
+L'étude de ces ressources permet ainsi de comprendre pourquoi les infrastructures destinées aux grands modèles d'IA nécessitent des investissements matériels importants. Elle ouvre également la voie à une question centrale pour la suite de cette recherche : comment adapter les choix technologiques et les niveaux de puissance informatique aux besoins réels, aux moyens disponibles et aux contraintes énergétiques des différents environnements ?
